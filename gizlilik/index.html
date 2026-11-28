@@ -37,10 +37,10 @@
 <table>
   <thead><tr><th>Veri</th><th>Örnek</th><th>Amaç</th></tr></thead>
   <tbody>
-    <tr><td>Cihaz ve reklam kimlikleri</td><td>Android reklam kimliği, uygulama grubu kimliği (app set ID)</td><td>Reklam gösterimi ve ölçümü, sıklık sınırı, sahtekarlığı önleme</td></tr>
+    <tr><td>Cihaz ve reklam kimlikleri</td><td>Android reklam kimliği, uygulama grubu kimliği (app set ID), varsa cihazda oturum açmış hesaplara ilişkin diğer kimlikler</td><td>Reklam gösterimi ve ölçümü, sıklık sınırı, sahtekarlığı önleme</td></tr>
     <tr><td>IP adresi</td><td>Cihazınızın IP adresi; buradan ülke/şehir düzeyinde yaklaşık konum tahmin edilebilir</td><td>Reklamı bölgeye uygun sunma, sahtekarlığı önleme</td></tr>
     <tr><td>Uygulama ve reklam etkileşimleri</td><td>Uygulamanın açılması, reklama dokunma, video izleme</td><td>Reklam ölçümü ve analiz</td></tr>
-    <tr><td>Teşhis bilgileri</td><td>Uygulama açılış süresi, donma oranı, enerji kullanımı</td><td>Reklam SDK'sının performansı ve analiz</td></tr>
+    <tr><td>Teşhis bilgileri</td><td>Uygulama açılış süresi, donma oranı, enerji kullanımı, kilitlenme günlükleri</td><td>Reklam SDK'sının performansı ve analiz</td></tr>
     <tr><td>Cihaz bilgileri</td><td>Cihaz modeli, işletim sistemi sürümü, dil, ekran boyutu</td><td>Reklamın cihaza uygun gösterilmesi</td></tr>
   </tbody>
 </table>
@@ -50,13 +50,13 @@
 
 <h3>Kişiselleştirilmiş reklam ve onay</h3>
 <ul>
-  <li><strong>AEA, Birleşik Krallık ve İsviçre:</strong> Oyunu ilk açtığınızda Google'ın onay yönetim aracı (User Messaging Platform, IAB TCF uyumlu) ile bir izin ekranı görürsünüz. Cihazınızda bilgi saklanmasına/okunmasına ve kişiselleştirilmiş reklamlara izin verip vermemek sizin seçiminizdir; izin vermezseniz yine de kişiselleştirilmemiş veya sınırlı reklamlar gösterilebilir. Seçiminizi istediğiniz zaman <strong>Ayarlar → Gizlilik seçenekleri</strong> bölümünden değiştirebilirsiniz.</li>
-  <li><strong>ABD'nin ilgili eyaletleri:</strong> Yasal gereklilik olduğunda aynı araç, kişisel verilerinizin hedefli reklam için "satılmasını/paylaşılmasını" reddetme seçeneğini sunar.</li>
+  <li><strong>AEA, Birleşik Krallık ve İsviçre:</strong> Oyunu ilk açtığınızda Google'ın onay yönetim aracı (User Messaging Platform, IAB TCF uyumlu) ile bir izin ekranı görürsünüz. Cihazınızda bilgi saklanmasına/okunmasına ve kişiselleştirilmiş reklamlara izin verip vermemek sizin seçiminizdir; izin vermezseniz yine de kişiselleştirilmemiş veya sınırlı reklamlar gösterilebilir. Seçiminizi istediğiniz zaman Oyundaki <strong>Ayarlar → Gizlilik seçenekleri</strong> bölümünden değiştirebilirsiniz (bu satır yalnızca onay gereken bölgelerde görünür).</li>
+  <li><strong>ABD'nin ilgili eyaletleri:</strong> Yasal gereklilik olduğunda aynı araç, kişisel verilerinizin hedefli reklam için "satılmasını/paylaşılmasını" reddetme seçeneğini sunar; bu seçenek Oyundaki <strong>Ayarlar → Gizlilik seçenekleri</strong> bölümündedir.</li>
   <li><strong>Herkes:</strong> Android'de <em>Ayarlar → Gizlilik → Reklamlar</em> (cihaza göre <em>Google → Reklamlar</em>) bölümünden reklam kimliğinizi sıfırlayabilir veya silebilirsiniz. Silindiğinde reklam SDK'sı bu kimliği kullanamaz.</li>
 </ul>
 
 <h2>4. Hukuki dayanaklar</h2>
-<p><strong>KVKK (6698 sayılı Kanun) kapsamında:</strong> Kişiselleştirilmiş reklam ve cihazda bilgi saklanması için açık rızanız (m. 5/1); reklamların sunulması, sahtekarlığın önlenmesi ve Oyunun ücretsiz sunulabilmesi için meşru menfaatimiz (m. 5/2-f). Reklam sağlayıcısının sunucuları yurt dışında olduğu için verileriniz yurt dışına aktarılır; bu aktarım KVKK m. 9'daki şartlara (Google'ın sunduğu standart sözleşmeler veya açık rızanız) dayanır.</p>
+<p><strong>KVKK (6698 sayılı Kanun) kapsamında:</strong> Kişiselleştirilmiş reklam ve cihazda bilgi saklanması için açık rızanız (m. 5/1); reklamların sunulması, sahtekarlığın önlenmesi ve Oyunun ücretsiz sunulabilmesi için meşru menfaatimiz (m. 5/2-f). Reklam verileri Google'ın reklam SDK'sı tarafından doğrudan Google'a (sunucuları ABD dahil yurt dışında) iletilir ve Google bu verileri kendi gizlilik politikası kapsamında işler. Bu nedenle verileriniz yurt dışına aktarılmış olur. Biz bu verileri almıyor ve saklamıyoruz.</p>
 <p><strong>GDPR / UK GDPR kapsamında:</strong> Kişiselleştirilmiş reklam ve cihaza erişim için onay (m. 6/1-a ve ePrivacy kuralları); sahtekarlığı önleme ve kişiselleştirilmemiş reklam ölçümü için meşru menfaat (m. 6/1-f). AEA dışına aktarımlar Google'ın Standart Sözleşme Maddeleri ve AB-ABD Veri Gizliliği Çerçevesi gibi mekanizmalarla korunur.</p>
 
 <h2>5. Haklarınız</h2>
@@ -74,7 +74,7 @@
 <p>Oyun hesap, parola veya ödeme bilgisi istemez. Reklam SDK'sının gönderdiği veriler şifreli bağlantı (TLS) üzerinden iletilir. Cihazınızdaki kayıt dosyası Android'in uygulama yalıtımıyla korunur.</p>
 
 <h2>9. Değişiklikler</h2>
-<p>Bu politikayı değiştirirsek bu sayfadaki tarihi güncelleriz. Önemli değişiklikleri (ör. yeni bir veri işleme amacı) ayrıca Oyun içinde duyururuz.</p>
+<p>Bu politikayı değiştirirsek bu sayfadaki tarihi güncelleriz. Önemli değişiklikleri (ör. yeni bir veri işleme amacı) ayrıca mağaza sayfasındaki sürüm notlarında duyururuz.</p>
 </main>
 <footer>© 2026 Nuri Akın · <a href="../destek/">Destek</a> · <a href="../privacy/" hreflang="en">Privacy Policy (English)</a></footer>
 </body>
