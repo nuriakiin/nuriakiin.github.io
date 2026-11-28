@@ -1,0 +1,4 @@
+# app-ads.txt - Compact Orbit Factory
+# AdMob yayıncı kimliği alınınca aşağıdaki satırın başındaki # kaldırılacak ve
+# pub-0000000000000000 gerçek kimlikle değiştirilecek.
+# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
